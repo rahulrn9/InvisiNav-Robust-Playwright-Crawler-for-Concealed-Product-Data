@@ -1,0 +1,4 @@
+playwright
+pandas
+scikit-learn
+python-dotenv

@@ -1,0 +1,1 @@
+<harvest_products.py code from assistant message>
